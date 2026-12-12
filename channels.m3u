@@ -1,0 +1,33 @@
+#EXTM3U
+
+# --- Крупные агрегаторы ---
+#EXTINF:-1 group-title="DropTV",DropTV MEGA (9000+ каналов)
+https://raw.githubusercontent.com/IPTVRU2026/IPTVMIR/main/IPTV_MEGA_PLAYLIST.m3u
+
+#EXTINF:-1 group-title="iptv-org",iptv-org Русскоязычные (~650 каналов)
+https://iptv-org.github.io/iptv/languages/rus.m3u
+#EXTINF:-1 group-title="iptv-org",iptv-org Россия (~450-500 каналов)
+https://iptv-org.github.io/iptv/countries/ru.m3u
+
+#EXTINF:-1 group-title="ngrch/iptv",ngrch Основной плейлист
+https://ngrch.github.io/iptv/ru.m3u
+
+#EXTINF:-1 group-title="Free-TV",Free-TV Россия (~59 каналов, часть может не работать)
+https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_russia.m3u8
+
+# --- Потоки с серверов Ростелекома (Zabava) ---
+#EXTINF:-1 group-title="Zabava (Ростелеком)",Zabava Full (2500+ потоков, все серверы)
+https://raw.githubusercontent.com/CrocoUser/zabava-project/refs/heads/main/zabava-full.m3u
+#EXTINF:-1 group-title="Zabava (Ростелеком)",Zabava EF (только главный сервер)
+https://raw.githubusercontent.com/CrocoUser/zabava-project/refs/heads/main/zabava-ef.m3u
+#EXTINF:-1 group-title="Zabava (Ростелеком)",Zabava Reg (главный сервер + регионы)
+https://raw.githubusercontent.com/CrocoUser/zabava-project/refs/heads/main/zabava-reg.m3u
+
+# --- Прочие проверяемые коллекции ---
+#EXTINF:-1 group-title="Loganet",Loganet Mega (все каналы)
+https://loganet.ru/mega.m3u
+#EXTINF:-1 group-title="Loganet",Loganet All (без 18+)
+https://loganet.vercel.app/LoganetXAll.m3u
+
+#EXTINF:-1 group-title="anthonyaxenov",anthonyaxenov IPTV (РФ и СНГ, ручная проверка)
+https://iptv.axenov.dev/
